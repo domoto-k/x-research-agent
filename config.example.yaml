@@ -1,0 +1,28 @@
+# 基本設定
+genre: "AIエージェント"
+language: "ja"
+tone: "opinionated"          # informative / casual / opinionated
+
+# リサーチ設定
+research:
+  hours_back: 36             # 何時間前までの投稿を対象にするか
+  min_likes: 15              # 最低いいね数（ノイズ除去）
+  max_results: 40            # 取得する投稿の上限
+  languages: ["ja", "en"]    # 対象言語
+
+# 投稿設定
+posting:
+  mode: "auto"               # draft | approve | auto
+  max_posts_per_run: 1
+  include_sources: true
+  max_length: 280
+  add_hashtags: true
+  hashtags:
+    - "#AIエージェント"
+    - "#AIAgent"
+
+# 安全設定（重要）
+safety:
+  require_human_approval_first_runs: 5   # 最初のN回は強制的に承認を求める
+  min_hours_between_posts: 6
+  skip_if_similar_exists: true
